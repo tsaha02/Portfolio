@@ -1,0 +1,124 @@
+.projectsGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.projectCard {
+  overflow: hidden;
+  position: relative;
+}
+
+.accentBar {
+  height: 4px;
+  width: 100%;
+}
+
+.cardContent {
+  padding: 32px;
+}
+
+.titleRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.projectTitle {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+}
+
+.tagline {
+  font-size: 0.9rem;
+  color: var(--accent-blue);
+  font-weight: 500;
+  margin-top: 4px;
+}
+
+.description {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.techStack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.techPill {
+  display: inline-block;
+  padding: 5px 12px;
+  background: rgba(168, 85, 247, 0.08);
+  border: 1px solid rgba(168, 85, 247, 0.15);
+  border-radius: 50px;
+  font-size: 0.78rem;
+  color: var(--accent-purple);
+  font-weight: 500;
+  transition: all var(--transition-fast);
+}
+
+.techPill:hover {
+  background: rgba(168, 85, 247, 0.18);
+  border-color: var(--accent-purple);
+  transform: translateY(-1px);
+}
+
+.toggleBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  color: var(--accent-blue);
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 8px 0;
+  font-family: inherit;
+  transition: color var(--transition-fast);
+}
+
+.toggleBtn:hover {
+  color: var(--accent-purple);
+}
+
+.featureList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 16px;
+  overflow: hidden;
+}
+
+.featureItem {
+  display: flex;
+  gap: 10px;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+.featureBullet {
+  color: var(--accent-purple);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+@media (max-width: 768px) {
+  .cardContent {
+    padding: 20px;
+  }
+
+  .projectTitle {
+    font-size: 1.25rem;
+  }
+}
